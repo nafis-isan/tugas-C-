@@ -1,0 +1,8 @@
+D:\Tugas bur rahmi project #1\Tugas bur rahmi project #1\obj\Debug\Tugas bur rahmi project #1.csproj.AssemblyReference.cache
+D:\Tugas bur rahmi project #1\Tugas bur rahmi project #1\obj\Debug\Tugas bur rahmi project #1.csproj.CoreCompileInputs.cache
+D:\Tugas bur rahmi project #1\Tugas bur rahmi project #1\bin\Debug\Tugas bur rahmi project #1.exe.config
+D:\Tugas bur rahmi project #1\Tugas bur rahmi project #1\bin\Debug\Tugas bur rahmi project #1.exe
+D:\Tugas bur rahmi project #1\Tugas bur rahmi project #1\bin\Debug\Tugas bur rahmi project #1.pdb
+D:\Tugas bur rahmi project #1\Tugas bur rahmi project #1\obj\Debug\Tugas bur rahmi project #1.exe
+D:\Tugas bur rahmi project #1\Tugas bur rahmi project #1\obj\Debug\Tugas bur rahmi project #1.pdb
+D:\Tugas bur rahmi project #1\Tugas bur rahmi project #1\obj\Debug\Tugas bur rahmi project #1.exe.config

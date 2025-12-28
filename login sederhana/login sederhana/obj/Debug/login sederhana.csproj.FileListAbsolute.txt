@@ -1,0 +1,11 @@
+D:\login sederhana\login sederhana\obj\Debug\login sederhana.csproj.AssemblyReference.cache
+D:\login sederhana\login sederhana\obj\Debug\login_sederhana.Form1.resources
+D:\login sederhana\login sederhana\obj\Debug\login_sederhana.Form2.resources
+D:\login sederhana\login sederhana\obj\Debug\login_sederhana.Properties.Resources.resources
+D:\login sederhana\login sederhana\obj\Debug\login sederhana.csproj.GenerateResource.cache
+D:\login sederhana\login sederhana\obj\Debug\login sederhana.csproj.CoreCompileInputs.cache
+D:\login sederhana\login sederhana\bin\Debug\login sederhana.exe.config
+D:\login sederhana\login sederhana\bin\Debug\login sederhana.exe
+D:\login sederhana\login sederhana\bin\Debug\login sederhana.pdb
+D:\login sederhana\login sederhana\obj\Debug\login sederhana.exe
+D:\login sederhana\login sederhana\obj\Debug\login sederhana.pdb

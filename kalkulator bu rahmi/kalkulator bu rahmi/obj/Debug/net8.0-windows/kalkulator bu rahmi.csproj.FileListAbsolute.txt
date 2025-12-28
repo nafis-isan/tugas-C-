@@ -1,0 +1,17 @@
+D:\kalkulator bu rahmi\kalkulator bu rahmi\obj\Debug\net8.0-windows\kalkulator_bu_rahmi.Form1.resources
+D:\kalkulator bu rahmi\kalkulator bu rahmi\obj\Debug\net8.0-windows\kalkulator_bu_rahmi.Properties.Resources.resources
+D:\kalkulator bu rahmi\kalkulator bu rahmi\obj\Debug\net8.0-windows\kalkulator bu rahmi.csproj.GenerateResource.cache
+D:\kalkulator bu rahmi\kalkulator bu rahmi\obj\Debug\net8.0-windows\kalkulator bu rahmi.GeneratedMSBuildEditorConfig.editorconfig
+D:\kalkulator bu rahmi\kalkulator bu rahmi\obj\Debug\net8.0-windows\kalkulator bu rahmi.AssemblyInfoInputs.cache
+D:\kalkulator bu rahmi\kalkulator bu rahmi\obj\Debug\net8.0-windows\kalkulator bu rahmi.AssemblyInfo.cs
+D:\kalkulator bu rahmi\kalkulator bu rahmi\obj\Debug\net8.0-windows\kalkulator bu rahmi.csproj.CoreCompileInputs.cache
+D:\kalkulator bu rahmi\kalkulator bu rahmi\bin\Debug\net8.0-windows\kalkulator bu rahmi.exe
+D:\kalkulator bu rahmi\kalkulator bu rahmi\bin\Debug\net8.0-windows\kalkulator bu rahmi.deps.json
+D:\kalkulator bu rahmi\kalkulator bu rahmi\bin\Debug\net8.0-windows\kalkulator bu rahmi.runtimeconfig.json
+D:\kalkulator bu rahmi\kalkulator bu rahmi\bin\Debug\net8.0-windows\kalkulator bu rahmi.dll
+D:\kalkulator bu rahmi\kalkulator bu rahmi\bin\Debug\net8.0-windows\kalkulator bu rahmi.pdb
+D:\kalkulator bu rahmi\kalkulator bu rahmi\obj\Debug\net8.0-windows\kalkulator bu rahmi.dll
+D:\kalkulator bu rahmi\kalkulator bu rahmi\obj\Debug\net8.0-windows\refint\kalkulator bu rahmi.dll
+D:\kalkulator bu rahmi\kalkulator bu rahmi\obj\Debug\net8.0-windows\kalkulator bu rahmi.pdb
+D:\kalkulator bu rahmi\kalkulator bu rahmi\obj\Debug\net8.0-windows\kalkulator bu rahmi.genruntimeconfig.cache
+D:\kalkulator bu rahmi\kalkulator bu rahmi\obj\Debug\net8.0-windows\ref\kalkulator bu rahmi.dll
